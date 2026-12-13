@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" width="620" height="210" role="img" aria-label="mods + experiments: soon">
+<style>
+.d{animation:d 14s linear infinite}@keyframes d{to{stroke-dashoffset:-180}}
+.q{animation:q 2.6s ease-in-out infinite}@keyframes q{50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.d,.q{animation:none}}
+</style>
+<rect x="3" y="3" width="614" height="204" rx="16" fill="#F6F8FA"/>
+<rect class="d" x="3" y="3" width="614" height="204" rx="16" fill="none" stroke="#D6249F" stroke-width="3" stroke-dasharray="12 8"/>
+<text class="q" x="52" y="130" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="84" font-weight="700" fill="#D6249F">???</text>
+<text x="250" y="104" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#0B0E14">mods + experiments</text>
+<rect x="250" y="126" width="92" height="38" rx="8" fill="#FFE9B8"/>
+<text x="296" y="153" text-anchor="middle" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="22" font-weight="700" fill="#6B4A00">soon</text>
+<text x="360" y="153" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="20" fill="#57606A">in the works</text>
+</svg>
