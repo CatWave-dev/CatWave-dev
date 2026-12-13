@@ -32,7 +32,7 @@
       <p>Small tools, one place: eight little Windows programs with a terminal look.</p>
       <p>Copy and move, see what fills a drive, convert, compress, cut video, rename, find files, and show all your screens in Discord.</p>
       <p>No account, no internet, no ads.</p>
-      <p><a href="https://github.com/CatWave-dev/underscore/releases/latest"><b>⬇ Download</b></a><br><sub>Windows 10 and 11 · English and French</sub></p>
+      <p><a href="https://catwave-dev.github.io/underscore/"><b>⬇ Download</b></a><br><sub>Windows 10 and 11 · English and French</sub></p>
     </td>
   </tr>
 </table>
