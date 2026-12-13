@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 76" width="360" height="76" role="img" aria-label="Download underscore_">
-<rect width="360" height="76" rx="10" fill="#5EEAD4"/>
-<text x="180" y="49" text-anchor="middle" textLength="252" lengthAdjust="spacingAndGlyphs" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="30" font-weight="700" fill="#07110F">[ DOWNLOAD ]</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 80" width="380" height="80" role="img" aria-label="Download underscore_">
+<style>.sw{animation:sw 6s ease-in infinite}@keyframes sw{0%,78%{transform:translateX(0)}100%{transform:translateX(560px)}}.u{animation:u 1.2s steps(1) infinite}@keyframes u{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.sw,.u{animation:none}.sw{display:none}}</style>
+<defs><clipPath id="b"><rect width="380" height="80" rx="10"/></clipPath></defs>
+<g clip-path="url(#b)">
+<rect width="380" height="80" fill="#5EEAD4"/>
+<g transform="skewX(-22)"><rect class="sw" x="-90" y="-10" width="54" height="100" fill="#FFFFFF" opacity=".42"/></g>
+</g>
+<text x="190" y="52" text-anchor="middle" textLength="247" lengthAdjust="spacingAndGlyphs" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="32" font-weight="700" fill="#07110F">[ DOWNLOAD<tspan class="u">_</tspan> ]</text>
 </svg>

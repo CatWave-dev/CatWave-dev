@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" width="620" height="210" role="img" aria-label="a game: soon">
-<style>
-.d{animation:d 14s linear infinite}@keyframes d{to{stroke-dashoffset:-180}}
-.q{animation:q 2.6s ease-in-out infinite}@keyframes q{50%{opacity:.45}}
-@media (prefers-reduced-motion:reduce){.d,.q{animation:none}}
-</style>
-<rect x="3" y="3" width="614" height="204" rx="16" fill="#F6F8FA"/>
-<rect class="d" x="3" y="3" width="614" height="204" rx="16" fill="none" stroke="#7C4DFF" stroke-width="3" stroke-dasharray="12 8"/>
-<text class="q" x="52" y="130" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="84" font-weight="700" fill="#7C4DFF">???</text>
-<text x="250" y="104" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="700" fill="#0B0E14">a game</text>
-<rect x="250" y="126" width="92" height="38" rx="8" fill="#FFE9B8"/>
-<text x="296" y="153" text-anchor="middle" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="22" font-weight="700" fill="#6B4A00">soon</text>
-<text x="360" y="153" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="20" fill="#57606A">in the works</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 112" width="760" height="112" role="img" aria-label="a game: soon, in the works">
+<style>.d{animation:d 20s linear infinite}@keyframes d{to{stroke-dashoffset:-200}}.h0{animation:h0 12s steps(1) infinite}@keyframes h0{0%,32.13%{opacity:1}32.53%{opacity:.2}32.93%{opacity:.9}33.33%,100%{opacity:0}}.h1{animation:h1 12s steps(1) infinite}@keyframes h1{0%,33.33%{opacity:0}33.73%{opacity:.9}34.13%{opacity:.3}34.53%,66.27%{opacity:1}66.67%,100%{opacity:0}}.h2{animation:h2 12s steps(1) infinite}@keyframes h2{0%,66.67%{opacity:0}67.07%{opacity:.9}67.47%{opacity:.3}67.87%,99.6%{opacity:1}100%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none !important}}</style>
+<rect x="3" y="3" width="754" height="106" rx="14" fill="#F6F8FA"/>
+<rect class="d" x="3" y="3" width="754" height="106" rx="14" fill="none" stroke="#7C4DFF" stroke-width="3" stroke-dasharray="12 8"/>
+<g class="h h0" fill="#7C4DFF"><rect x="56" y="24" width="11" height="11"/><rect x="56" y="37" width="11" height="11"/><rect x="30" y="50" width="11" height="11"/><rect x="43" y="50" width="11" height="11"/><rect x="56" y="50" width="11" height="11"/><rect x="69" y="50" width="11" height="11"/><rect x="82" y="50" width="11" height="11"/><rect x="56" y="63" width="11" height="11"/><rect x="56" y="76" width="11" height="11"/></g>
+<g class="h h1" fill="#7C4DFF" opacity="0"><rect x="43" y="24" width="11" height="11"/><rect x="69" y="24" width="11" height="11"/><rect x="30" y="37" width="11" height="11"/><rect x="43" y="37" width="11" height="11"/><rect x="56" y="37" width="11" height="11"/><rect x="69" y="37" width="11" height="11"/><rect x="82" y="37" width="11" height="11"/><rect x="30" y="50" width="11" height="11"/><rect x="43" y="50" width="11" height="11"/><rect x="56" y="50" width="11" height="11"/><rect x="69" y="50" width="11" height="11"/><rect x="82" y="50" width="11" height="11"/><rect x="43" y="63" width="11" height="11"/><rect x="56" y="63" width="11" height="11"/><rect x="69" y="63" width="11" height="11"/><rect x="56" y="76" width="11" height="11"/></g>
+<g class="h h2" fill="#7C4DFF" opacity="0"><rect x="30" y="24" width="11" height="11"/><rect x="82" y="24" width="11" height="11"/><rect x="43" y="37" width="11" height="11"/><rect x="56" y="37" width="11" height="11"/><rect x="69" y="37" width="11" height="11"/><rect x="30" y="50" width="11" height="11"/><rect x="43" y="50" width="11" height="11"/><rect x="69" y="50" width="11" height="11"/><rect x="82" y="50" width="11" height="11"/><rect x="43" y="63" width="11" height="11"/><rect x="56" y="63" width="11" height="11"/><rect x="69" y="63" width="11" height="11"/><rect x="30" y="76" width="11" height="11"/><rect x="82" y="76" width="11" height="11"/></g>
+<text x="128" y="50" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="36" font-weight="700" fill="#0B0E14">a game</text>
+<rect x="128" y="64" width="98" height="34" rx="8" fill="#FFE9B8"/>
+<text x="177" y="89" text-anchor="middle" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" font-weight="700" fill="#6B4A00">soon</text>
+<text x="244" y="89" font-family="'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#4B5563">in the works</text>
 </svg>

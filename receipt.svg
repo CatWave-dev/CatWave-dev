@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" width="400" height="470" role="img" aria-label="A till receipt from catwave and Claude: ideas, me. code, Claude. testing, me. breaking it, me. fixing it, Claude. bugs, shared. Total: one project, so far. Thank you, come again.">
+<style>text{font-family:'Cascadia Mono','Cascadia Code','JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:22px}.p{transform-box:fill-box;transform-origin:50% 0;animation:p 7s ease-in-out infinite}@keyframes p{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(.6deg)}}.u{animation:u 1.2s steps(1) infinite}@keyframes u{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.p,.u{animation:none}}</style>
+<g class="p">
+<path d="M30,18 L370,18 L370,436 L360,448 L350,436 L340,448 L330,436 L320,448 L310,436 L300,448 L290,436 L280,448 L270,436 L260,448 L250,436 L240,448 L230,436 L220,448 L210,436 L200,448 L190,436 L180,448 L170,436 L160,448 L150,436 L140,448 L130,436 L120,448 L110,436 L100,448 L90,436 L80,448 L70,436 L60,448 L50,436 L40,448 L30,436 Z" fill="#F4F1EA" stroke="#CFC8B8" stroke-width="2" stroke-linejoin="round"/>
+<text x="41.6" y="62" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#14181D" xml:space="preserve">    CATWAVE + CLAUDE    </text>
+<text x="41.6" y="91" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="400" fill="#5B6470" xml:space="preserve">   small things dept.   </text>
+<text x="41.6" y="120" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="400" fill="#9AA2AD" xml:space="preserve">------------------------</text>
+<text x="41.6" y="149" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="400" fill="#14181D" xml:space="preserve">ideas ............... me</text>
+<text x="41.6" y="178" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="400" fill="#14181D" xml:space="preserve">code ............ Claude</text>
+<text x="41.6" y="207" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="400" fill="#14181D" xml:space="preserve">testing ............. me</text>
+<text x="41.6" y="236" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="400" fill="#14181D" xml:space="preserve">breaking it ......... me</text>
+<text x="41.6" y="265" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="400" fill="#14181D" xml:space="preserve">fixing it ....... Claude</text>
+<text x="41.6" y="294" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="400" fill="#14181D" xml:space="preserve">bugs ............ shared</text>
+<text x="41.6" y="323" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="400" fill="#9AA2AD" xml:space="preserve">------------------------</text>
+<text x="41.6" y="352" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#14181D" xml:space="preserve">TOTAL          1 project</text>
+<text x="41.6" y="381" textLength="316.8" lengthAdjust="spacingAndGlyphs" font-weight="400" fill="#5B6470" xml:space="preserve">                (so far)</text>
+<text x="54.8" y="418" textLength="290.4" lengthAdjust="spacingAndGlyphs" fill="#5B6470" xml:space="preserve">thank you, come again<tspan class="u">_</tspan></text>
+</g>
+</svg>
