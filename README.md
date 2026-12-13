@@ -25,7 +25,7 @@
 <table>
   <tr>
     <td width="56%">
-      <a href="https://github.com/CatWave-dev/underscore"><img src="https://raw.githubusercontent.com/CatWave-dev/underscore/main/docs/shot-tools.png" width="100%" alt="underscore_: small tools, one place"></a>
+      <a href="https://github.com/CatWave-dev/underscore"><img src="https://raw.githubusercontent.com/CatWave-dev/underscore/main/docs/demo.gif" width="100%" alt="underscore_: small tools, one place"></a>
     </td>
     <td>
       <h3><a href="https://github.com/CatWave-dev/underscore">underscore_</a></h3>
